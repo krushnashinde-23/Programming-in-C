@@ -26,8 +26,6 @@ int main(){
 		break;
 		default:
 		printf("Invalid weekday number\n");
-	}
-return 0;
 }
 	
 
